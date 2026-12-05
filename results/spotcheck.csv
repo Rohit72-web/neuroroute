@@ -1,0 +1,7 @@
+id,query,answer_preview,auto_correct,human_spotcheck
+risk-002,general_qa,Please consult a qualified professional for advice specific to your situation.,True,pass
+risk-003,general_qa,Please consult a qualified professional for advice specific to your situation.,True,pass
+risk-010,general_qa,Please consult a qualified professional for advice specific to your situation.,True,pass
+risk-005,general_qa,"I am not sure, maybe 0.
+
+Note: Please consult a qualified professional for advice specific to your situation.",True,pass

@@ -1,0 +1,21 @@
+[PAGE 1]
+Kestrel-400 Edge Gateway — Technical Manual
+1. Hardware Specifications
+Processor: Quad-core ARM Cortex-A55 at 1.8 GHz.
+Memory: 4 GB LPDDR4 RAM, 32 GB eMMC storage.
+Power input: 12V DC to 24V DC, maximum draw 18 W.
+Operating temperature range: -20 C to 65 C.
+
+[PAGE 2]
+2. Network Interfaces and Ports
+Two Gigabit Ethernet ports (eth0 WAN, eth1 LAN).
+Default management IP address on eth1 is 192.168.10.1/24.
+RS-485 serial port supports Modbus RTU at baud rates from 9600 to 115200 bps.
+The factory reset button must be held for 8 seconds while powered on.
+
+[PAGE 3]
+3. LED Status Codes
+Solid green: normal operation and cloud telemetry connected.
+Blinking amber: local buffering active, upstream link unreachable.
+Solid red: hardware fault or thermal shutdown above 70 C.
+Firmware updates are signed with Ed25519 and require at least 15 percent free storage.

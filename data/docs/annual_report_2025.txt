@@ -1,0 +1,25 @@
+[PAGE 1]
+Aurora Grid Technologies — Annual Report 2025
+Executive Summary
+Aurora Grid Technologies operates regional energy storage and smart-grid software across 14 cities.
+In fiscal year 2025, the company expanded its battery telemetry network by 38 percent and reduced unplanned substation outages to 0.4 hours per site.
+Chief Executive Officer: Meera Kulkarni. Headquarters: Pune, India.
+
+[PAGE 2]
+Financial Highlights (FY 2025)
+Total revenue in 2025 was 142.8 million USD, up from 118.0 million USD in 2024.
+Operating expenses totaled 96.4 million USD, yielding a net profit of 29.5 million USD.
+Research and development spending reached 18.2 million USD (12.7 percent of revenue).
+Cash and cash equivalents stood at 54.0 million USD at year end.
+
+[PAGE 3]
+Workforce and Operations
+Full-time headcount at the end of 2025 was 640 employees, compared to 520 employees in 2024.
+Engineering accounts for 58 percent of total staff.
+Annual customer retention rate remained at 96.5 percent across municipal utilities.
+Note: Historical headcount figures prior to 2022 are not included in this report.
+
+[PAGE 4]
+Risk Factors and Outlook
+Supply chain lead times for lithium-iron-phosphate cells averaged 14 weeks in 2025.
+For 2026, management projects revenue between 165 million USD and 175 million USD, assuming stable grid-interconnection permitting timelines.

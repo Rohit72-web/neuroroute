@@ -1,0 +1,43 @@
+{
+  "date_utc": "2026-12-05T09:18:26.979029+00:00",
+  "seed": 42,
+  "mock": true,
+  "val_ece": 0.1613,
+  "tuned_tau": {
+    "low": 0.7,
+    "mid": 0.8,
+    "high": 0.5
+  },
+  "models": {
+    "S": {
+      "model": "qwen2.5:1.5b",
+      "provider": "ollama",
+      "price_in_per_mtok": 0.0,
+      "price_out_per_mtok": 0.0
+    },
+    "M": {
+      "model": "M",
+      "provider": "openai_compatible",
+      "price_in_per_mtok": 0.0,
+      "price_out_per_mtok": 0.0
+    },
+    "L": {
+      "model": "L",
+      "provider": "openai_compatible",
+      "price_in_per_mtok": 0.0,
+      "price_out_per_mtok": 0.0
+    },
+    "V": {
+      "model": "V",
+      "provider": "openai_compatible",
+      "price_in_per_mtok": 0.0,
+      "price_out_per_mtok": 0.0
+    },
+    "VLM": {
+      "model": "VLM",
+      "provider": "openai_compatible",
+      "price_in_per_mtok": 0.0,
+      "price_out_per_mtok": 0.0
+    }
+  }
+}

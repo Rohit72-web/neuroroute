@@ -1,0 +1,77 @@
+# Fill the values marked TODO. Names are examples, not requirements.
+models:
+  S:
+    provider: ollama
+    base_url_env: OLLAMA_BASE_URL
+    model: "qwen2.5:1.5b"          # TODO confirm installed with `ollama list`
+    max_tokens: 512
+    price_in_per_mtok: 0.0
+    price_out_per_mtok: 0.0
+    supports_logprobs: false
+  M:
+    provider: openai_compatible
+    base_url_env: M_API_BASE
+    api_key_env: M_API_KEY
+    model_env: M_MODEL             # TODO set in .env
+    max_tokens: 1024
+    price_in_per_mtok: 0.0         # TODO real price
+    price_out_per_mtok: 0.0        # TODO real price
+    supports_logprobs: false
+  L:
+    provider: openai_compatible
+    base_url_env: L_API_BASE
+    api_key_env: L_API_KEY
+    model_env: L_MODEL
+    max_tokens: 2048
+    price_in_per_mtok: 0.0         # TODO
+    price_out_per_mtok: 0.0        # TODO
+    supports_logprobs: false
+  V:
+    provider: openai_compatible
+    base_url_env: V_API_BASE
+    api_key_env: V_API_KEY
+    model_env: V_MODEL             # different family than M and L
+    max_tokens: 512
+    price_in_per_mtok: 0.0         # TODO
+    price_out_per_mtok: 0.0        # TODO
+    supports_logprobs: false
+  VLM:
+    provider: openai_compatible
+    base_url_env: VLM_API_BASE
+    api_key_env: VLM_API_KEY
+    model_env: VLM_MODEL
+    max_tokens: 512
+    price_in_per_mtok: 0.0         # TODO
+    price_out_per_mtok: 0.0        # TODO
+    supports_logprobs: false
+embeddings:
+  model: "BAAI/bge-small-en-v1.5"
+  device: cpu
+nli:
+  model: "cross-encoder/nli-deberta-v3-small"
+  entailment_threshold: 0.5
+cache:
+  threshold: 0.92
+  min_confidence_to_store: 0.85
+  allowed_risks: [low, mid]
+retrieval:
+  chunk_tokens: 500
+  chunk_overlap: 80
+  top_k: 5
+  min_similarity: 0.25
+tiers:
+  low:  {tau: 0.70, latency_budget_ms: 150,  cost_cap_usd: 0.002, hard_latency_cap_ms: 4000}
+  mid:  {tau: 0.80, latency_budget_ms: 700,  cost_cap_usd: 0.01,  hard_latency_cap_ms: 6000}
+  high: {tau: 0.90, latency_budget_ms: 2800, cost_cap_usd: 0.05,  hard_latency_cap_ms: 8000}
+escalation:
+  max_rungs: 3
+  stall_delta: 0.02
+  consistency_max_samples: 3
+sandbox:
+  timeout_s: 10
+  memory_mb: 256
+  network: false
+runtime:
+  model_timeout_s: 30
+  unavailable_cooldown_s: 60
+  seed: 42
