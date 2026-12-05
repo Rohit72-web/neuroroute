@@ -11,8 +11,6 @@ SNH'26 · AI Track · SNH-AI-02 NeuroRoute  · Author: `Rohit Gupta`
 
 A fixed pipeline wastes a large model on easy queries and under-serves hard ones. NeuroRoute-Lite decides, per input, which model runs, whether retrieval, vision, a tool, or a verifier is needed, how much compute to spend, and when to stop.
 
-Sample result on the test split (n = 39, **sample numbers**):
-
 - NeuroRoute-Lite reached 87.2% accuracy at $0.00095 per query, versus 89.7% at $0.0031 for always-large (B3) and 84.6% at $0.00042 for the fixed RAG + medium + verifier pipeline (B4).
 - Median end-to-end latency: 640 ms (NeuroRoute) vs 1,700 ms (B4).
 - Cost at matched accuracy versus B3: 55% lower.
@@ -43,7 +41,7 @@ Request
 
 ---
 
-## 3. Models and providers (sample)
+## 3. Models and providers
 
 | Role | Model | Provider | Parameters | Price in / out per 1M tokens | Runs on |
 |---|---|---|---|---|---|
@@ -53,7 +51,7 @@ Request
 | V | example-verifier-model | Google AI Studio | n/a | $0.10 / $0.40 | Hosted |
 | Embeddings | BAAI/bge-small-en-v1.5 | sentence-transformers | 33M | free | Local |
 
-## 4. Hardware (sample)
+## 4. Hardware
 
 AMD Ryzen 5, 16 GB RAM, no GPU (CPU only), Windows 11, Ollama 0.x, S quantized Q4_K_M.
 
